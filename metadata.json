@@ -1,0 +1,8 @@
+{
+  "name": "SmileAI Dental Platform",
+  "description": "A complete SaaS solution for modern dental clinics featuring AI diagnosis, smart scheduling, and automated patient management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
